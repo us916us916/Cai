@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tasheera.One B2B rate card</title>
+<meta name="claude:search" content="A one-page B2B rate card for Tasheera.One visa processing services, listing e-visa service rates in US dollars for Albania and Armenia. It shows each rate as a large price tag, the service scope as three steps, and the terms, with blanks still to fill for government fees, validity date and contact details. A second tab lets a partner agency fill in a quote request and send it by WhatsApp or email. Styled like a passport cover band over a clean printable sheet; also called a price list or tariff sheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#120b0d);
+--ink:light-dark(#16131a,#f3eeee);
+--mute:light-dark(#5d5660,#b9adb0);
+--rule:light-dark(#e4dfe1,#3a2c30);
+--cover:#6b1d2a;--coverInk:#fbf4f1;
+--gold:light-dark(#0b5d63,#5fc6cc);
+--card:light-dark(#faf7f7,#1d1316);
+--blank:light-dark(#fff1c2,#3b3112);--blankInk:light-dark(#6a4c00,#ffd977)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1040px;margin:0 auto}
+header{background:var(--cover);color:var(--coverInk)}
+header .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 32px}
+.brand{font-weight:800;font-stretch:112%;font-size:clamp(20px,2.6vw,26px);letter-spacing:.01em;opacity:.95}
+h1{font-weight:800;font-stretch:112%;font-size:clamp(34px,5.4vw,52px);line-height:1.05;margin:10px 0 0}
+.meta{font-size:15px;opacity:.85;text-align:right}
+.meta b{display:block;font-size:17px;opacity:1}
+.rates{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:4px}
+.rate{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:22px 22px 18px;position:relative;display:flex;flex-direction:column;gap:6px}
+.country{font-weight:700;font-size:20px}
+.kind{color:var(--mute);font-size:15px}
+.price{font-weight:800;font-stretch:118%;font-size:clamp(44px,6vw,60px);line-height:1;margin-top:auto;padding-top:14px;color:var(--cover)}
+:root[data-theme=dark] .price{color:#f08a9a}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .price{color:#f08a9a}}
+.price small{font-size:17px;font-weight:600;font-stretch:100%;color:var(--mute);margin-left:6px}
+.note{color:var(--mute);font-size:14px;margin:14px 0 0}
+h2{font-weight:800;font-stretch:112%;font-size:24px;line-height:1.15;margin:0 0 14px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.steps li{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:12px 14px;font-weight:600}
+.steps li span{flex:none;width:32px;height:32px;border-radius:50%;background:var(--gold);color:var(--bg);display:grid;place-items:center;font-weight:800;font-size:15px}
+ul.terms{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.terms li{padding-left:18px;position:relative}
+.terms li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:7px;border-radius:2px;background:var(--gold)}
+.fill{background:var(--blank);color:var(--blankInk);border-radius:5px;padding:1px 8px;font-weight:700;white-space:nowrap}
+footer{border-top:4px solid var(--cover)}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px 32px}
+.field{border-bottom:1.5px solid var(--rule);padding-bottom:6px}
+.field label{display:block;font-size:13px;color:var(--mute)}
+.field div{font-weight:600;min-height:1.5em}
+.disclaim{grid-column:1/-1;color:var(--mute);font-size:13px;margin:6px 0 0}
+@media print{
+ @page{size:A4;margin:12mm}
+ :root{color-scheme:light}
+ body{background:#fff;color:#16131a;font-size:12.5px}
+ header{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .band{padding:16px 22px}
+ .rate,.steps li,.fill,.steps li span{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .price{font-size:44px;color:#6b1d2a}
+ h1{font-size:34px}
+}
+nav{border-bottom:1px solid var(--rule);background:var(--bg)}
+nav .wrap{display:flex;gap:4px}
+nav a{display:inline-flex;align-items:center;min-height:48px;padding:0 16px;color:var(--mute);text-decoration:none;font-weight:700;border-bottom:3px solid transparent}
+nav a[aria-current=page]{color:var(--ink);border-bottom-color:var(--cover)}
+nav a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+[hidden]{display:none!important}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px 20px}
+form .wide{grid-column:1/-1}
+form label{display:grid;gap:6px;font-weight:600;font-size:15px}
+form small{font-weight:400;color:var(--mute);font-size:13px}
+input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1.5px solid var(--rule);border-radius:10px;padding:11px 12px;min-height:46px;width:100%}
+textarea{min-height:90px;resize:vertical}
+.btn{font:inherit;font-weight:700;border:0;border-radius:10px;min-height:46px;padding:0 20px;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+.pri{background:var(--cover);color:#fff}.sec{background:var(--card);color:var(--ink);border:1.5px solid var(--rule)}
+.out{margin-top:24px;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:18px}
+.out pre{white-space:pre-wrap;font:15px/1.55 Archivo,system-ui,sans-serif;margin:0 0 16px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.howto{color:var(--mute);font-size:15px;margin:0 0 18px;max-width:68ch}
+@media print{nav,#v-request{display:none!important}}
+</style>
+</head>
+<body>
+
+<header class="band">
+ <div class="wrap">
+  <div>
+   <div class="brand">Tasheera.One</div>
+   <h1>B2B visa processing rates</h1>
+  </div>
+  <div class="meta"><b>Partner rate card</b>All rates in US dollars (USD)</div>
+ </div>
+</header>
+
+<nav><div class="wrap scroll"><a href="#rates" id="t-rates">Rates</a><a href="#request" id="t-request">Request a quote</a></div></nav>
+
+<main>
+<div id="v-rates">
+ <section class="band">
+  <div class="wrap">
+   <div class="rates" id="rates"></div>
+   <p class="note">Government visa fees: <span class="fill">included / excluded, to confirm</span>. Optional add-ons such as flights, hotels and insurance are quoted separately.</p>
+  </div>
+ </section>
+
+ <section class="band" style="padding-top:0">
+  <div class="wrap cols">
+   <div>
+    <h2>Every application covers three steps</h2>
+    <ol class="steps">
+     <li><span>1</span>Document pre-check</li>
+     <li><span>2</span>Online application handling</li>
+     <li><span>3</span>Status tracking</li>
+    </ol>
+   </div>
+   <div>
+    <h2>Terms</h2>
+    <ul class="terms">
+     <li>Rates <span class="fill">include / exclude</span> government visa fees.</li>
+     <li>Optional add-ons (flights, hotels, insurance) are quoted separately.</li>
+     <li>Service fees are non-refundable once an application is submitted.</li>
+     <li>Visa decisions and processing times rest solely with the issuing authorities.</li>
+     <li>Rates valid until <span class="fill">date to add</span>.</li>
+    </ul>
+   </div>
+  </div>
+ </section>
+</div>
+
+<section class="band" id="v-request" hidden>
+ <div class="wrap">
+  <h2>Request a quote</h2>
+  <p class="howto">Fill in the request, then send it to us on WhatsApp or by email. We reply with your quote and follow up in the same chat or email thread. Please don't add passport scans or ID numbers here; we ask for documents once you confirm.</p>
+  <form id="f" novalidate>
+   <label>Agency name<input id="q-agency" autocomplete="organization"></label>
+   <label>Partner code <small>The code we gave you, if you have one</small><input id="q-code"></label>
+   <label>Contact person<input id="q-name" autocomplete="name"></label>
+   <label>Your phone or email<input id="q-contact"></label>
+   <label>Visa<select id="q-visa"></select></label>
+   <label>Number of travellers<input id="q-pax" type="number" min="1" value="1" inputmode="numeric"></label>
+   <label>Travel from<input id="q-from" type="date"></label>
+   <label>Travel to<input id="q-to" type="date"></label>
+   <label class="wide">Notes<textarea id="q-notes" placeholder="Nationalities, urgency, add-ons you'd like quoted"></textarea></label>
+   <div class="wide acts"><button class="btn pri" type="submit">Prepare my request</button><span id="err" class="note" style="margin:0"></span></div>
+  </form>
+  <div class="out" id="out" hidden>
+   <pre id="msg"></pre>
+   <div class="acts">
+    <a class="btn pri" id="wa" target="_blank" rel="noopener" hidden>Send on WhatsApp</a>
+    <button class="btn sec" type="button" id="copy">Copy request</button>
+    <span id="copied" class="note" style="margin:0"></span>
+   </div>
+   <p class="note" id="where"></p>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="band">
+ <div class="wrap">
+  <div class="field"><label>Contact name</label><div><span class="fill">to add</span></div></div>
+  <div class="field"><label>Tasheera.One email</label><div><span class="fill">to add</span></div></div>
+  <div class="field"><label>WhatsApp</label><div><span class="fill">to add</span></div></div>
+  <div class="field"><label>Website</label><div><span class="fill">to add</span></div></div>
+  <p class="disclaim">Highlighted fields are still to be filled in before this card goes to partners.</p>
+ </div>
+</footer>
+
+<script>
+{
+ const WHATSAPP=''; // number in international format, digits only
+ const EMAIL='';    // Tasheera.One address
+ const rates=[
+  {c:'Albania',k:'e-Visa',p:50},
+  {c:'Armenia',k:'e-Visa, stay up to 21 days',p:15},
+  {c:'Armenia',k:'e-Visa, stay up to 120 days',p:73}
+ ];
+ const $=id=>document.getElementById(id);
+ $('rates').innerHTML=rates.map(r=>
+  `<div class="rate"><div class="country">${r.c}</div><div class="kind">${r.k}</div><div class="price">$${r.p}<small>USD</small></div></div>`
+ ).join('');
+ $('q-visa').innerHTML=rates.map(r=>`<option>${r.c} ${r.k} ($${r.p})</option>`).join('');
+ const show=()=>{
+  const v=location.hash==='#request'?'request':'rates';
+  $('v-rates').hidden=v!=='rates';
+  $('v-request').hidden=v!=='request';
+  for(const t of ['rates','request']){
+   if(t===v)$('t-'+t).setAttribute('aria-current','page');else $('t-'+t).removeAttribute('aria-current');
+  }
+ };
+ addEventListener('hashchange',show);
+ show();
+ const keep=['q-agency','q-code','q-name','q-contact'];
+ try{for(const k of keep){const v=localStorage.getItem('ts-'+k);if(v)$(k).value=v}}catch(e){}
+ let text='';
+ $('f').addEventListener('submit',e=>{
+  e.preventDefault();
+  const g=id=>$(id).value.trim();
+  if(!g('q-agency')||!g('q-name')||!g('q-contact')){$('err').textContent='Please add your agency, contact person and phone or email.';return}
+  $('err').textContent='';
+  try{for(const k of keep)localStorage.setItem('ts-'+k,g(k))}catch(e){}
+  const lines=['Tasheera.One quote request',
+   'Agency: '+g('q-agency'),
+   g('q-code')?'Partner code: '+g('q-code'):'',
+   'Contact: '+g('q-name')+', '+g('q-contact'),
+   'Visa: '+g('q-visa'),
+   'Travellers: '+(g('q-pax')||'1'),
+   (g('q-from')||g('q-to'))?'Travel dates: '+(g('q-from')||'?')+' to '+(g('q-to')||'?'):'',
+   g('q-notes')?'Notes: '+g('q-notes'):''].filter(Boolean);
+  text=lines.join('\n');
+  $('msg').textContent=text;
+  $('wa').hidden=!WHATSAPP;
+  if(WHATSAPP)$('wa').href='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(text);
+  const w=[];
+  if(WHATSAPP)w.push('WhatsApp +'+WHATSAPP);
+  if(EMAIL)w.push('email at '+EMAIL);
+  $('where').textContent=w.length?'Send it to us on '+w.join(' or by ')+'.':'Our WhatsApp number and email will be added here soon.';
+  $('copied').textContent='';
+  $('out').hidden=false;
+  $('out').scrollIntoView({block:'nearest'});
+ });
+ $('copy').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(text);$('copied').textContent='Copied'}
+  catch(e){$('copied').textContent='Select the text above to copy it'}
+ });
+}
+</script>
+</body>
+</html>
