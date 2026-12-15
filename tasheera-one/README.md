@@ -12,6 +12,6 @@ One-page B2B rate card for partner agencies, with two tabs:
 Still to fill in before sending to partners (highlighted on the page):
 
 - Contact details
-- WhatsApp number and Tasheera.One email: set `WHATSAPP` and `EMAIL` at the top of the script
+- Tasheera.One email: set `EMAIL` at the top of the script (WhatsApp is set)
 
 Open the file in a browser to view it; it prints on one A4 page from the Rates tab.
